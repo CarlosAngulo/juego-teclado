@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>teclas</title>
+  </head>
+  <body>
+    <div id="app">
+      <div id="ui-layer">
+        <div id="score-board">Puntos: <span id="score">0</span></div>
+        <div id="level-display">Nivel: <span id="level">1</span></div>
+        <div id="message-overlay" class="hidden">
+          <h1 id="message-title">Teclas</h1>
+          <p id="message-subtitle">Presiona cualquier tecla para comenzar</p>
+        </div>
+      </div>
+      <canvas id="game-canvas"></canvas>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
